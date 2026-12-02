@@ -1424,25 +1424,6 @@
       object-fit: cover;
     }
 
-    .team-logo--hadou {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: clamp(1rem, 2.5vw, 1.35rem);
-      background: rgba(255, 255, 255, 0.02);
-    }
-
-    .team-logo--hadou img {
-      object-fit: contain;
-      filter: invert(1) brightness(1.08);
-      max-height: clamp(4rem, 12vw, 6rem);
-      width: auto;
-    }
-
-    .team-block--profile:hover .team-logo--hadou {
-      border-color: rgba(255, 255, 255, 0.22);
-    }
-
     .team-block--profile .team-profile-text {
       min-width: 0;
     }
