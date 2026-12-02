@@ -1097,7 +1097,7 @@
       margin-top: clamp(3rem, 8vh, 5rem);
       padding-top: clamp(2rem, 5vh, 3rem);
       border-top: 1px solid var(--line);
-      max-width: 36rem;
+      max-width: 42rem;
       transition: border-color 0.55s var(--ease), box-shadow 0.65s var(--ease), transform 0.65s var(--ease);
     }
 
@@ -1121,7 +1121,7 @@
       align-items: flex-start;
       gap: 0;
       width: 100%;
-      max-width: 36rem;
+      max-width: 42rem;
       padding: clamp(1.1rem, 2.5vw, 1.4rem) clamp(1rem, 2.2vw, 1.25rem) clamp(1rem, 2.2vw, 1.25rem);
       border: 1px solid var(--line);
       border-radius: 2px;
@@ -1169,7 +1169,9 @@
     .solo-house-key-visual {
       margin: 0;
       width: 100%;
-      max-width: 36rem;
+      max-width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
       border-radius: 1px;
       overflow: hidden;
       line-height: 0;
@@ -1178,7 +1180,9 @@
     .solo-house-key-visual__img {
       display: block;
       width: 100%;
-      height: auto;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
       vertical-align: top;
       transition: transform 0.55s var(--ease), opacity 0.55s var(--ease);
     }
@@ -1189,6 +1193,305 @@
 
     .preview-block:hover .solo-house-key-visual__img--preview {
       transform: translateY(-2px);
+    }
+
+    .solo-house-announce {
+      gap: 0;
+    }
+
+    .solo-house-announce .solo-house-heading,
+    .solo-house-announce .project-title--solo {
+      margin-top: clamp(1rem, 2.4vh, 1.35rem);
+      margin-bottom: 0;
+    }
+
+    .solo-house-main-copy {
+      font-family: "Noto Sans JP", "Syne", sans-serif;
+      font-weight: 700;
+      font-size: clamp(1.28rem, 5vw, 2.05rem);
+      line-height: 1.4;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+      margin: clamp(0.85rem, 2vh, 1.15rem) 0 0;
+      max-width: 22em;
+    }
+
+    html[data-lang="en"] .solo-house-main-copy {
+      font-family: "Syne", system-ui, sans-serif;
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.03em;
+      max-width: none;
+    }
+
+    .solo-house-intro {
+      margin: clamp(0.95rem, 2.2vh, 1.25rem) 0 0;
+      font-size: clamp(0.92rem, 1.2vw, 1.02rem);
+      font-weight: 300;
+      line-height: 1.85;
+      letter-spacing: 0.01em;
+      color: var(--muted);
+    }
+
+    .solo-house-theme {
+      margin: clamp(1.5rem, 4vh, 2.35rem) 0 0;
+      font-family: "Noto Sans JP", "Syne", sans-serif;
+      font-weight: 600;
+      font-size: clamp(1.05rem, 2.6vw, 1.38rem);
+      line-height: 1.6;
+      letter-spacing: 0.02em;
+      color: var(--brand-gold);
+    }
+
+    html[data-lang="en"] .solo-house-theme {
+      font-family: "Syne", system-ui, sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .solo-house-premiere {
+      margin: clamp(1.5rem, 3.8vh, 2.1rem) 0 0;
+      padding-top: clamp(0.95rem, 2.2vh, 1.2rem);
+      border-top: 1px solid var(--line);
+      width: 100%;
+    }
+
+    .solo-house-premiere__date {
+      display: block;
+      font-size: clamp(0.95rem, 1.3vw, 1.08rem);
+      font-weight: 500;
+      line-height: 1.55;
+      letter-spacing: 0.02em;
+      color: var(--fg);
+    }
+
+    .solo-house-premiere__where {
+      display: block;
+      margin-top: 0.3rem;
+      font-size: clamp(0.86rem, 1.1vw, 0.95rem);
+      font-weight: 300;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .solo-house-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      gap: 0.75rem 0.85rem;
+      width: 100%;
+      margin-top: clamp(1.1rem, 2.6vh, 1.45rem);
+    }
+
+    a.form-submit {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      box-sizing: border-box;
+    }
+
+    .solo-house-btn {
+      min-height: 3.1rem;
+    }
+
+    .solo-house-block {
+      width: 100%;
+      margin-top: clamp(2rem, 5vh, 2.85rem);
+      padding-top: clamp(1.5rem, 3.5vh, 2rem);
+      border-top: 1px solid var(--line);
+    }
+
+    .solo-house-block:first-of-type {
+      margin-top: clamp(1.6rem, 3.8vh, 2.2rem);
+    }
+
+    .solo-house-block h3 {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(0.68rem, 1.1vw, 0.76rem);
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--fg);
+      margin: 0 0 0.9rem;
+    }
+
+    .solo-house-block h3:not(:first-child) {
+      margin-top: 1.5rem;
+    }
+
+    .solo-house-block h3.solo-house-theme {
+      font-family: "Noto Sans JP", "Syne", sans-serif;
+      font-size: clamp(1.05rem, 2.6vw, 1.38rem);
+      font-weight: 600;
+      line-height: 1.6;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      color: var(--brand-gold);
+      margin: 0 0 1rem;
+    }
+
+    html[data-lang="en"] .solo-house-block h3.solo-house-theme {
+      font-family: "Syne", system-ui, sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .solo-house-announce > .i18n-ja,
+    .solo-house-announce > .i18n-en {
+      width: 100%;
+    }
+
+    .solo-house-block p {
+      margin: 0 0 1em;
+      font-size: clamp(0.92rem, 1.15vw, 1.02rem);
+      font-weight: 300;
+      line-height: 1.85;
+      letter-spacing: 0.01em;
+      color: var(--muted);
+    }
+
+    .solo-house-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .solo-house-block .solo-house-theme {
+      margin: 0 0 1rem;
+    }
+
+    .solo-house-block .solo-house-hosts {
+      margin: 0 0 0.85rem;
+      font-size: clamp(0.98rem, 1.25vw, 1.08rem);
+      font-weight: 400;
+      line-height: 1.7;
+      color: var(--fg);
+    }
+
+    .solo-house-hosts span {
+      display: block;
+    }
+
+    .solo-house-schedule {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .solo-house-schedule li {
+      display: grid;
+      gap: 0.2rem;
+      margin: 0 0 0.95rem;
+      padding-bottom: 0.95rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: clamp(0.9rem, 1.15vw, 1rem);
+      line-height: 1.65;
+    }
+
+    .solo-house-schedule li:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .solo-house-schedule__when {
+      color: var(--fg);
+      font-weight: 500;
+    }
+
+    .solo-house-schedule__what {
+      color: var(--muted);
+      font-weight: 300;
+    }
+
+    .solo-house-block .solo-house-note {
+      margin-top: 1rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .solo-house-sns-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+    }
+
+    .solo-house-sns-list > li + li {
+      margin-top: 0.35rem;
+    }
+
+    .solo-house-sns-list a,
+    .solo-house-ig-list a {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.3rem 0.85rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--fg);
+      line-height: 1.55;
+    }
+
+    .solo-house-sns-list a:hover,
+    .solo-house-sns-list a:focus-visible,
+    .solo-house-ig-list a:hover,
+    .solo-house-ig-list a:focus-visible {
+      color: var(--brand-gold);
+      outline: none;
+    }
+
+    .solo-house-sns-list__label,
+    .solo-house-ig-list__region {
+      font-size: 0.92rem;
+      font-weight: 400;
+      color: inherit;
+      overflow-wrap: anywhere;
+    }
+
+    .solo-house-ig-list {
+      list-style: none;
+      margin: 0.35rem 0 1.15rem;
+      padding: 0;
+    }
+
+    .solo-house-ig-kicker {
+      margin: 0.35rem 0 0.15rem;
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .solo-house-ig-list__handle {
+      font-family: "Syne", system-ui, sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--brand-gold);
+      overflow-wrap: anywhere;
+    }
+
+    .project-row--detail {
+      border-bottom: none;
+    }
+
+    .project-row--detail:hover {
+      padding-left: 0;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .project-row--detail .solo-house-preview-stack {
+      max-width: 44rem;
+      padding: 0;
+      border: none;
+      box-shadow: none;
+    }
+
+    .project-row--detail:hover .solo-house-preview-stack {
+      border: none;
+      box-shadow: none;
     }
 
     .block-title {
@@ -1959,6 +2262,20 @@
     }
 
     @media (max-width: 768px) {
+      .solo-house-actions {
+        flex-direction: column;
+      }
+
+      .solo-house-btn {
+        width: 100%;
+      }
+
+      .solo-house-ig-list a,
+      .solo-house-sns-list a {
+        flex-direction: column;
+        gap: 0.25rem;
+      }
+
       .nav-toggle {
         display: block;
       }
@@ -1999,6 +2316,20 @@
     @media (max-width: 560px) {
       .form-row-2 {
         grid-template-columns: 1fr;
+      }
+
+      .solo-house-actions {
+        flex-direction: column;
+      }
+
+      .solo-house-btn {
+        width: 100%;
+      }
+
+      .solo-house-ig-list a,
+      .solo-house-sns-list a {
+        flex-direction: column;
+        gap: 0.25rem;
       }
     }
 
@@ -2136,7 +2467,8 @@
       section:hover::before {
         opacity: 0;
       }
-      .project-row:hover {
+      .project-row:hover,
+      .project-row--detail:hover {
         padding-left: 0;
         box-shadow: none;
         transform: none;

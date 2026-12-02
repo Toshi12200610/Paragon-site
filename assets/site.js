@@ -264,6 +264,11 @@
             el.setAttribute("placeholder", c === "en" ? en : ja);
           }
         });
+        document.querySelectorAll("[data-alt-ja]").forEach(function (el) {
+          var ja = el.getAttribute("data-alt-ja");
+          var en = el.getAttribute("data-alt-en");
+          el.setAttribute("alt", c === "en" ? en : ja);
+        });
         var stepC = document.getElementById("contactStepConfirm");
         if (stepC && !stepC.hidden && typeof window._paragonRefillConfirm === "function") {
           window._paragonRefillConfirm();
